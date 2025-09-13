@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Daily Mood Check-In</title>
+    <link rel="stylesheet" href="ai4.css">
+    <link rel="stylesheet" href="ai.py">
+</head>
+<body>
+    <h2>How are you feeling today?</h2>
+    <form action="/submit" method="POST">
+        <label>Mood:</label>
+        <select name="mood">
+            <option value="Happy">😊 Happy</option>
+            <option value="Sad">😢 Sad</option>
+            <option value="Stressed">😖 Stressed</option>
+            <option value="Excited">😄 Excited</option>
+        </select><br><br>
+
+        <label>Journal Entry:</label><br>
+        <textarea name="journal" rows="5" cols="40" placeholder="Write about your day..."></textarea><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    <img src="c:\Users\ADMIN\Pictures\Saved Pictures\d.webp" alt="">
+</body>
+</html>
+
